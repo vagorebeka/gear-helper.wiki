@@ -16,12 +16,12 @@ npm run dev
 Ezutan php artisan serve-el indítja el a servert amit a localhost:8000-es porton el ér(a böngésző fent lévő kereső motorába kell beírni), a home gombra kattintva már tud is bejelentkezni és regisztrálni is belépve megnézheti az itemeket ki listázva amin tud torolni módositani és a részleteket is megnézheti róla valamint egy másik fülon tud itemet hozzáadni . Az összehasonlítás fül meg nem áll rendelkezésre .
 
 Az a View/item-ben találhatóak a megjelentitett  nézetek 
-A create.blade.php : felel az új itemek felvételéért .
-Az item.blade.php : ki listázza az itemeket és ezeken van egy módosítás törlés es részleteket megjelenítésé .
---Felhasznált react componensek ItemDetailModal,ItemList,(osszehasonlit --ez még nem készült el ).jsx állományok .
-Az edit.blade.php : az itemek módosítóra ad lehetőséget .
-A delete-button.blade.php meg method delete-et kuld amivel törli az egyik itemet .
-A show.blade.php : pedig a részleteket jeleníti meg .
-osszehasonlit.blade.php : még fejlesztés alatt áll.
+1. A create.blade.php : felel az új itemek felvételéért .
+2. Az item.blade.php : ki listázza az itemeket és ezeken van egy módosítás törlés es részleteket megjelenítésé .
+  --Felhasznált react componensek ItemDetailModal,ItemList,(osszehasonlit --ez még nem készült el ).jsx állományok .
+3. Az edit.blade.php : az itemek módosítóra ad lehetőséget .
+4. A delete-button.blade.php meg method delete-et kuld amivel törli az egyik itemet .
+5. A show.blade.php : pedig a részleteket jeleníti meg .
+6. osszehasonlit.blade.php : még fejlesztés alatt áll.
 
 
