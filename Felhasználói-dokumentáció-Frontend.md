@@ -1,6 +1,7 @@
 Telepitési lépések :
 Töltse le a a code gombra kattintva egy zip fileban .
 Csomagolja ki a filet majd nyomjon a mappára egy jobb klikket es a git bash here-re nyomjon rá. (ehhez szükséges letölteni a gitet).
+Mindenképp töltse le a Xamppot .
 Majd az alábbi parancsokat irja bele : 
 1. composer install 
 2. npm install --force
