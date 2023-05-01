@@ -20,6 +20,6 @@ Nyisaa meg vs code-al a programok nyomjon fent a new terminalra es ott irja az a
 
 
 Ezutan php artisan serve-el inditja el a servert amit a localhost:8000-es porton el ér,
-a home gombra kattintva már tud is bejelentkezni és regisztrálni is  belépve megnézheti az itemeket ki listázva amin tud torolni módositani és a részleteket is megnézheti róla valamint egy másik fülon tud itemet hozzáadni .
+a home gombra kattintva már tud is bejelentkezni és regisztrálni is  belépve megnézheti az itemeket ki listázva amin tud torolni módositani és a részleteket is megnézheti róla valamint egy másik fülon tud itemet hozzáadni . Az összehasonlítás  fül meg nem áll rendelkezésre .
 
 
