@@ -7,7 +7,7 @@ Majd az alábbi parancsokat irja bele :
 3. npm run dev
 4. cp .env.example .env
 5. php artisan key:generate
-6.php artisan migrate
+6. php artisan migrate
 
 bootstrap telepitése : 
 Nyisaa meg vs code-al a programok nyomjon fent a new terminalra es ott irja az alabbi parancsokat:
