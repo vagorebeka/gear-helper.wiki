@@ -10,7 +10,8 @@ Majd az alábbi parancsokat irja bele :
 6.php artisan migrate
 
 bootstrap telepitése : 
-Nyisaa meg vs code-al a programok nyomjon fent a new terminalra es ott irja az alabbi parancsokat.
+Nyisaa meg vs code-al a programok nyomjon fent a new terminalra es ott irja az alabbi parancsokat:
+
 1.composer install
 2.composer require laravel/ui --dev
 3.php artisan ui bootstrap
